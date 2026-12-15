@@ -1,2 +1,3 @@
 # python
-Python applications and automation.
+
+My Python applications and automation projects.
